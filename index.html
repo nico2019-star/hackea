@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hackea Mi Corazón 💖</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <div class="game-container">
+      <div class="glass-card">
+        <h1>💻 Hackea Mi Corazón</h1>
+
+        <p class="subtitle">Solo ella puede desbloquear el código secreto...</p>
+
+        <div class="terminal" id="terminal">
+          <div class="line">> Iniciando sistema romántico...</div>
+
+          <div class="line">> Acceso restringido 🔒</div>
+
+          <div class="line">> Ingresa el código correcto:</div>
+        </div>
+
+        <div class="input-box">
+          <input
+            type="text"
+            id="codeInput"
+            placeholder="Escribe el código secreto..."
+            autocomplete="off"
+          />
+
+          <button id="unlockBtn">Desbloquear ✨</button>
+        </div>
+
+        <div class="hearts-container" id="heartsContainer"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
